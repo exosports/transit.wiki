@@ -19,7 +19,7 @@ Now push your edits back into Github:
 ```shell
 git push origin develop
 ```
-Once you are ready to merge your branch into the master, browse into the repo [webpage](https://github.com/exosports/transit), click the [branches](https://github.com/exosports/transit/branches) button, and then click the 'New pull request button'.  Do not merge unless you are [Patricio](https://github.com/pcubillos/), [Jasmina](https://github.com/dzesmin), or [Joe](https://github.com/joeharr4); or unless you have explicit approval from them to merge.
+Once you are ready to merge your branch into the master, browse into the repo's [webpage](https://github.com/exosports/transit), click the [branches](https://github.com/exosports/transit/branches) button, and then click the 'New pull request' button.  Do not merge unless you are [Patricio](https://github.com/pcubillos/), [Jasmina](https://github.com/dzesmin), or [Joe](https://github.com/joeharr4); or unless you have explicit approval from them to merge.
 
 ### Editing code:
 Once you are done with you changes and you checked that Transit runs, use the status git command to see the edited files:
