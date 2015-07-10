@@ -5,6 +5,7 @@ This wiki contains some basic steps to follow if you want to make contributions 
 * [Editing code](#editing-code)
 * [Rebase](#rebase)
 * [Commit history](#commit-history)
+* [Diff](#diff)
 
 ### Work in branches: 
 When editing the code, do not directly work in the Default branch (master).  Rather create a new branch with the checkout git command.  For example, create a branch named 'develop':
@@ -77,4 +78,10 @@ Now, keep working.
 To display the commit history, run the log command:
 ```shell
 git log
+```
+
+### Diff:
+Show the files changed between two commits (e.g. between commits 8bf81be1 and 2f911e6f):
+```shell
+git diff --name-only 8bf81be1 2f911e6f
 ```
