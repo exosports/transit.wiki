@@ -61,7 +61,7 @@ git commit -m"Added John Doe to the Team Members list in the README.md. Resolves
 ```
 
 ### Rebase:
-What if the Default branch added new commits while you were working on your branch?  No problems, remase let's you incorporate those changes into you branch, so you can keep developing.  First make sure that you pulled the most current master code to your working directory:
+What if the Default branch added new commits while you were working on your branch?  No problems, rebase let's you incorporate those changes into you branch, so you can keep developing.  First make sure that you pulled the most current master code to your working directory:
 ```shell
 git checkout master
 git pull origin master
